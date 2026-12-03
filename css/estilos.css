@@ -71,6 +71,7 @@ h2 {
     font-size: 15px;
     font-weight: bold;
     padding: 12px 28px;
+    font-family: inherit;
     border: 1px solid #2e6b45;
     border-radius: 5px;
     cursor: pointer;
@@ -471,6 +472,218 @@ hr {
     margin-top: 10px;
 }
 
+/* ---------- Avisos y nombre de usuario ---------- */
+
+.aviso {
+    padding: 12px 40px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.aviso.exito {
+    background-color: #dcebdc;
+    color: #2e6b45;
+}
+
+.aviso.error {
+    background-color: #f6dede;
+    color: #b33a3a;
+}
+
+nav span {
+    margin-left: 25px;
+    font-size: 15px;
+    color: #777;
+}
+
+main > h1 {
+    margin-bottom: 15px;
+}
+
+.boton + .boton {
+    margin-left: 10px;
+}
+
+/* ---------- Botones chicos (tablas) ---------- */
+
+.boton-chico {
+    display: inline-block;
+    background-color: #2e6b45;
+    color: white;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    padding: 6px 12px;
+    border: 1px solid #2e6b45;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.boton-chico:hover {
+    background-color: #24553a;
+}
+
+.boton-rojo {
+    background-color: #b33a3a;
+    border-color: #b33a3a;
+}
+
+.boton-rojo:hover {
+    background-color: #8f2d2d;
+}
+
+/* ---------- Tablas ---------- */
+
+.tabla-scroll {
+    overflow-x: auto;
+    margin: 15px 0 20px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 14px;
+}
+
+.tabla th,
+.tabla td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e2dc;
+}
+
+.tabla th {
+    background-color: #dcebdc;
+    color: #2e6b45;
+    font-size: 13px;
+}
+
+.tabla form {
+    display: flex;
+    align-items: center;
+}
+
+.tabla input[type="number"] {
+    width: 80px;
+    padding: 6px;
+    margin-right: 8px;
+}
+
+.acciones {
+    white-space: nowrap;
+}
+
+.acciones form {
+    display: inline-block;
+    margin-left: 6px;
+}
+
+.chico {
+    color: #777;
+    font-size: 12px;
+}
+
+/* ---------- Mi pedido ---------- */
+
+.vacio {
+    color: #666;
+    margin: 15px 0 20px;
+}
+
+.total {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.total strong {
+    color: #2e6b45;
+    font-size: 24px;
+    margin-left: 8px;
+}
+
+/* ---------- Panel de empleado y administrador ---------- */
+
+.opciones-panel {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.opcion {
+    width: 23%;
+    margin: 1%;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #222;
+    transition: border-color 0.3s;
+}
+
+.opcion:hover {
+    border-color: #2e6b45;
+}
+
+.opcion h3 {
+    color: #2e6b45;
+    margin-bottom: 8px;
+}
+
+.opcion p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* ---------- Formularios del administrador ---------- */
+
+.form-admin {
+    max-width: 500px;
+}
+
+select,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: white;
+}
+
+select:focus,
+textarea:focus {
+    border-color: #2e6b45;
+    outline: none;
+}
+
+.tabla select {
+    width: auto;
+    padding: 6px;
+    margin-right: 8px;
+}
+
+input[type="checkbox"] {
+    display: inline;
+    width: auto;
+    margin-right: 8px;
+}
+
+.casilla {
+    margin-top: 20px;
+}
+
+.form-admin .boton {
+    margin-top: 25px;
+}
+
 /* ---------- Celular ---------- */
 
 @media (max-width: 768px) {
@@ -540,5 +753,22 @@ hr {
     .info {
         padding-left: 0;
         margin-top: 20px;
+    }
+
+    .aviso {
+        padding: 12px 20px;
+    }
+
+    .opcion {
+        width: 48%;
+    }
+
+    .tabla {
+        font-size: 13px;
+    }
+
+    .tabla th,
+    .tabla td {
+        padding: 8px 6px;
     }
 }

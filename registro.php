@@ -1,25 +1,11 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raíz Verde - Registro</title>
-    <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
+<?php
+require "includes/inicio.php";
 
-    <header>
-        <a href="index.html" class="logo">
-            <img src="img/logo.svg" alt="Logo">
-            Raíz Verde
-        </a>
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="login.html">Iniciar sesión</a>
-            <a href="registro.html" class="activo">Regístrate</a>
-        </nav>
-    </header>
+$titulo = "Registro";
+$pagina = "registro";
+
+include "includes/encabezado.php";
+?>
 
     <main class="pagina-formulario">
 
@@ -32,7 +18,7 @@
         <section class="formulario">
             <h1>Crear cuenta</h1>
 
-            <form>
+            <form action="controladores/registro.php" method="post" onsubmit="return validar()">
                 <label for="nombre">NOMBRE</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Ej. María">
 
@@ -48,17 +34,16 @@
                 <label for="confirmar">CONFIRMAR CONTRASEÑA</label>
                 <input type="password" id="confirmar" name="confirmar" placeholder="••••••••">
 
-                <button type="button" class="boton" onclick="registrar()">Registrarme</button>
+                <button type="submit" class="boton">Registrarme</button>
             </form>
 
             <p id="mensaje"></p>
 
-            <p class="subtitulo">¿Ya tienes cuenta? <a href="login.html" class="enlace">Inicia sesión</a></p>
+            <p class="subtitulo">¿Ya tienes cuenta? <a href="login.php" class="enlace">Inicia sesión</a></p>
         </section>
 
     </main>
 
     <script src="js/registro.js"></script>
 
-</body>
-</html>
+<?php include "includes/pie.php"; ?>

@@ -1,4 +1,6 @@
-function registrar() {
+// Se ejecuta cuando se presiona "Registrarme".
+// Si regresa false el formulario NO se envía al servidor.
+function validar() {
     var nombre = document.getElementById("nombre").value;
     var apellidos = document.getElementById("apellidos").value;
     var correo = document.getElementById("correo").value;
@@ -9,14 +11,16 @@ function registrar() {
     if (nombre == "" || apellidos == "" || correo == "" || contrasena == "" || confirmar == "") {
         mensaje.innerHTML = "Llena todos los campos.";
         mensaje.style.color = "#b33a3a";
+        return false;
     } else if (contrasena.length < 8) {
         mensaje.innerHTML = "La contraseña debe tener 8 caracteres o más.";
         mensaje.style.color = "#b33a3a";
+        return false;
     } else if (contrasena != confirmar) {
         mensaje.innerHTML = "Las contraseñas no coinciden.";
         mensaje.style.color = "#b33a3a";
-    } else {
-        mensaje.innerHTML = "¡Cuenta creada! Ya puedes iniciar sesión.";
-        mensaje.style.color = "#2e6b45";
+        return false;
     }
+
+    return true;
 }
