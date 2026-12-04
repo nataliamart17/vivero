@@ -8,8 +8,7 @@ require_once __DIR__ . "/../config/conexion.php";
 require_once __DIR__ . "/../modelos/usuario.php";
 require_once __DIR__ . "/../modelos/planta.php";
 require_once __DIR__ . "/../modelos/pedido.php";
-
-// ---------- Listas que se usan en varias páginas ----------
+//listas que se usan en las pag
 $categorias = array(
     "interior" => "Plantas de interior",
     "exterior" => "Plantas de exterior",
@@ -21,8 +20,7 @@ $colores = array("verde", "verde-claro", "azul", "beige", "lila");
 $imagenes = array("hojas.svg", "suculenta.svg", "cactus.svg", "pinchos.svg");
 $estados = array("pendiente", "en camino", "entregado");
 $roles = array("cliente", "empleado", "administrador");
-
-// ---------- Revisar que el usuario con sesión siga existiendo ----------
+// checar que el usuario con sesión siga existiendo
 // El rol se vuelve a leer de la base de datos en cada visita, así si el administrador
 // cambia el rol de alguien (o lo elimina) el cambio se aplica de inmediato.
 if (isset($_SESSION["id_usuario"])) {
@@ -35,7 +33,7 @@ if (isset($_SESSION["id_usuario"])) {
     }
 }
 
-// ---------- Funciones ----------
+// el apartado de funciones:
 
 // Cambia caracteres como < y > para que no se ejecuten como HTML al mostrarlos
 function limpiar($texto) {
@@ -60,7 +58,7 @@ function todas_las_filas($resultado) {
 }
 
 // Guarda un aviso en la sesión para mostrarlo en la siguiente página
-// $tipo puede ser "exito" o "error"
+// tipo puede ser exito o error
 function poner_mensaje($texto, $tipo) {
     $_SESSION["mensaje"] = $texto;
     $_SESSION["tipo_mensaje"] = $tipo;

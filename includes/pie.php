@@ -1,5 +1,5 @@
     <footer>
-        <p>Calle Ejemplo 123, San Luis Potosí · Lunes a sábado de 9:00 a 18:00 · Tel. 444 000 0000</p>
+        <p>Calle polvillo #240, San Luis Potosí · Lunes a sábado de 9:00 a 18:00 · Tel. 485 108 9643</p>
     </footer>
 
 </body>
